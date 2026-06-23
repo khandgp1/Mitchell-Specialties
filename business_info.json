@@ -1,20 +1,20 @@
 {
-  "businessName": "Business Name",
+  "businessName": "Mitchell Specialties",
   "establishedYear": "2011",
   "phone": {
-    "formatted": "(000) 000-0000",
-    "raw": "0000000000"
+    "formatted": "(870) 236-1116",
+    "raw": "8702361116"
   },
   "location": {
-    "cityState": "City, ST"
+    "cityState": "Paragould, AR"
   },
   "recentWorkCities": [
-    "City 1",
-    "City 2",
-    "City 3"
+    "Paragould",
+    "Jonesboro",
+    "Brookland"
   ],
   "reviewCities": [
-    "City 1",
-    "City 2"
+    "Paragould",
+    "Jonesboro"
   ]
 }
